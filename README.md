@@ -72,10 +72,11 @@ speed comparison.
 
 ## Evidence and limitations
 
-Capture screenshots of the commands and actual output in the Ubuntu VM. The
-small synthetic dataset cannot establish general model performance or
-reproduce the paper's results. Record hardware, model/runtime details, unusual
-responses, and any failures in the report.
+Screenshots of the initial manual probes, automated zero-shot and few-shot
+runs, and evaluation summary are in `screenshots/`. The small synthetic
+dataset cannot establish general model performance or reproduce the paper's
+results. Record hardware, model/runtime details, unusual responses, and any
+failures in the report.
 
 ## Paper
 
