@@ -1,0 +1,13 @@
+message,expected_template,raw_response,exact_match,elapsed_seconds
+2026-12-02 10:15:32 ERROR User 1042 failed authentication,<timestamp> ERROR User <*> failed authentication,"
+<timestamp> ERROR User <*> failed authentication",true,19.935
+2026-12-02 10:16:45 ERROR User 2051 failed authentication,<timestamp> ERROR User <*> failed authentication,"
+<timestamp> ERROR User <*> failed authentication",true,2.677
+2026-12-02 10:20:01 INFO Service apache2 started,<timestamp> INFO Service <*> started,"
+<timestamp> INFO Service apache2 started",false,2.365
+2026-12-02 10:25:44 INFO Service nginx started,<timestamp> INFO Service <*> started,"
+<timestamp> INFO Service nginx started",false,2.440
+2026-12-02 10:30:12 WARN Disk /dev/sda1 at 92% capacity,<timestamp> WARN Disk <*> at <*>% capacity,"
+<timestamp> WARN Disk /dev/sda1 at 92% capacity",false,4.023
+2026-12-02 10:31:45 WARN Disk /dev/sdb1 at 86% capacity,<timestamp> WARN Disk <*> at <*>% capacity,"
+<timestamp> WARN Disk /dev/sdb1 at 86% capacity",false,3.909
