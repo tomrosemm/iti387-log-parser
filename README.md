@@ -52,6 +52,24 @@ two examples, kept separate from the test set; the paper used four. Both
 conditions use the same model settings, including temperature 0. Review the
 raw CSV responses before interpreting the summary.
 
+## Observed results
+
+Run on December 2, 2026, in the Ubuntu VM with CodeLlama 7B:
+
+| Prompt condition | Exact matches | Accuracy | Mean response time |
+| --- | ---: | ---: | ---: |
+| Zero-shot | 2/6 | 33.3% | 5.89 seconds |
+| Few-shot | 3/6 | 50.0% | 4.62 seconds |
+
+Both conditions matched the two authentication messages. Few-shot matched one
+of two service-start messages, while zero-shot matched neither. Neither
+condition matched either disk-capacity message because the device paths were
+not replaced with `<*>`. Few-shot produced one additional exact match on this
+six-message test set; this small result does not establish general model
+performance or reproduce the paper. The first request in each run took longer
+than subsequent requests, so the mean response times are not a controlled
+speed comparison.
+
 ## Evidence and limitations
 
 Capture screenshots of the commands and actual output in the Ubuntu VM. The
