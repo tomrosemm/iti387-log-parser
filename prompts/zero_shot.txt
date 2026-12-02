@@ -1,0 +1,8 @@
+Extract the reusable log template from the message below.
+
+Replace the date and time with <timestamp>. Replace changing values such as
+IDs, names, paths, and numbers with <*>. Keep constant text exactly as written.
+Return only one line containing the template. Do not include a label, explanation,
+or code fence.
+
+Log: {message}

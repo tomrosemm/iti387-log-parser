@@ -1,0 +1,16 @@
+Extract the reusable log template from the message below.
+
+Replace the date and time with <timestamp>. Replace changing values such as
+IDs, names, paths, and numbers with <*>. Keep constant text exactly as written.
+Return only one line containing the template. Do not include a label, explanation,
+or code fence.
+
+Examples:
+Log: 2026-11-29 08:00:00 INFO Backup job backup-17 completed
+Template: <timestamp> INFO Backup job <*> completed
+
+Log: 2026-11-29 08:10:00 ERROR Database connection to db01 failed
+Template: <timestamp> ERROR Database connection to <*> failed
+
+Now extract the template from this message:
+Log: {message}
