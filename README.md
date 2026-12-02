@@ -15,6 +15,12 @@ This is a classroom demonstration, not a reproduction of the paper's study.
 
 No third-party Python packages are required.
 
+## Environment used
+
+Verified in the Ubuntu VM on December 2, 2026: 11 GiB guest-visible RAM,
+4 CPUs, and a 49 GB root filesystem with 35 GB available (no swap). The VM
+reported Python 3.14.4, Ollama 0.40.19, and `codellama:7b` (3.8 GB).
+
 ## Run
 
 From the repository root, run both prompt conditions:
